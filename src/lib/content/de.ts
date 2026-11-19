@@ -120,7 +120,7 @@ export const contentDe = {
   },
   whatsappReviews: {
     title: "WhatsApp-Kundenbewertungen",
-    subtitle: "Was unsere zufriedenen Kunden über ihr StreamVault-Abonnement sagen.",
+    subtitle: "Was unsere zufriedenen Kunden über ihr TV Suisse-Abonnement sagen.",
     agentName: "Kundensupport",
     statusOnline: "Online",
     placeholderMessage: "Nachricht schreiben...",
@@ -157,7 +157,7 @@ export const contentDe = {
           { sender: "client", text: "Guten Tag, kann ich einen 24-stündigen kostenlosen Test haben?" },
           { sender: "agent", text: "Hallo Sophie, natürlich! Hier sind Ihre Zugangsdaten: Host: http://... User: test_837 Pass: 9283" },
           { sender: "client", text: "Der 24-Stunden-Test war sehr überzeugend, ich habe gerade das 12-Monats-Abo abgeschlossen! Der Support über WhatsApp ist superschnell, gut gemacht." },
-          { sender: "agent", text: "Danke Sophie! Willkommen bei StreamVault. Der Service ist nun für 1 Jahr aktiv." }
+          { sender: "agent", text: "Danke Sophie! Willkommen bei TV Suisse. Der Service ist nun für 1 Jahr aktiv." }
         ]
       },
       {
@@ -190,7 +190,7 @@ export const contentDe = {
     resultsCapped: "Es werden nur die ersten 300 Treffer angezeigt. Bitte Suche verfeinern.",
   },
   footer: {
-    description: "StreamVault bietet Premium-IPTV-Abonnements in der Schweiz an. Hohe Bildqualität, stabile Server und ein riesiger VOD-Katalog.",
+    description: "TV Suisse bietet Premium-IPTV-Abonnements in der Schweiz an. Hohe Bildqualität, stabile Server und ein riesiger VOD-Katalog.",
     quickLinks: "Schnellzugriff",
     legal: "Rechtliches & Sicherheit",
     rights: "Alle Rechte vorbehalten. Premium IPTV Service.",

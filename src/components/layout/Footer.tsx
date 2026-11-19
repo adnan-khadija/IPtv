@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { contentDe } from "@/lib/content/de";
+import { contentFr } from "@/lib/content/fr";
 import type { SVGProps } from "react";
 
 // WhatsApp Business number (digits only, with country code, no +)
@@ -20,14 +22,17 @@ const InstagramIcon = (props: SVGProps<SVGSVGElement>) => (
 );
 
 export default function Footer() {
-  const c = contentDe;
+  const pathname = usePathname() || "";
+  const isFrench = pathname.startsWith("/fr");
+  const c = isFrench ? contentFr : contentDe;
 
   const footerLinks = {
     product: [
-      { label: c.nav.home, href: "/" },
-      { label: c.nav.channels, href: "/channels" },
-      { label: c.nav.faq, href: "/#faq" },
-      { label: c.nav.contact, href: "/contact" },
+      { label: c.nav.home, href: isFrench ? "/fr" : "/" },
+      { label: c.nav.channels, href: isFrench ? "/fr/channels" : "/channels" },
+      { label: "Blog", href: isFrench ? "/fr/blog" : "/blog" },
+      { label: c.nav.faq, href: isFrench ? "/fr#faq" : "/#faq" },
+      { label: c.nav.contact, href: isFrench ? "/fr/contact" : "/contact" },
     ],
     legal: [
       { label: c.footer.terms, href: "/terms" },
@@ -42,14 +47,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <Link href="/" className="flex items-center gap-2 mb-4 group">
+            <Link href={isFrench ? "/fr" : "/"} className="flex items-center gap-2 mb-4 group">
               <svg className="w-8 h-8 text-[var(--color-accent)] fill-[var(--color-accent)]/10 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="2" y="5" width="20" height="14" rx="2.5" stroke="currentColor" strokeWidth="2" />
                 <path d="M17 2H7L12 5L17 2Z" fill="currentColor"/>
                 <polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="currentColor" strokeWidth="1"/>
               </svg>
               <span className="text-2xl font-black font-title text-[var(--color-accent)] uppercase tracking-tight">
-                StreamVault
+                TV Suisse
               </span>
             </Link>
             <p className="text-sm text-gray-400 leading-relaxed max-w-xs">
@@ -117,7 +122,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-gray-500">
-            © {new Date().getFullYear()} StreamVault. {c.footer.rights}
+            © {new Date().getFullYear()} TV Suisse. {c.footer.rights}
           </p>
           <div className="flex items-center gap-2 text-xs text-[#25D366]">
             <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
