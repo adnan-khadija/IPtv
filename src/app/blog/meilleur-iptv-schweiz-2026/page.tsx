@@ -91,7 +91,7 @@ export default function ArticleIPTVVergleich() {
           <ul>
             <li><strong>Serverstabilität</strong> — Keine Unterbrechungen, besonders bei Sportevents</li>
             <li><strong>Senderanzahl</strong> — Mindestens 20 000 für ein gutes Angebot</li>
-            <li><strong>Bildqualität</strong> — HD ist Pflicht, 4K ist ideal</li>
+            <li><strong>Bildqualität</strong> — HD und Full HD garantiert</li>
             <li><strong>Schweizer Sender</strong> — SRF, RTS, RSI, Blue Sport, MySports</li>
             <li><strong>Kundensupport</strong> — Am besten per WhatsApp für schnelle Hilfe</li>
             <li><strong>Kostenloser Test</strong> — Seriöse Anbieter bieten 24h gratis</li>
@@ -160,7 +160,7 @@ export default function ArticleIPTVVergleich() {
 
           <h2>Fazit: Bestes IPTV Schweiz 2026</h2>
           <p>
-            Ein guter IPTV-Dienst in der Schweiz bietet <strong>stabile Server, 30 000+ Sender in HD/4K,
+            Ein guter IPTV-Dienst in der Schweiz bietet <strong>stabile Server, 30 000+ Sender in HD,
             alle Schweizer Kanäle und einen reaktionsschnellen Support</strong>. Bei einem Preis ab
             3.83 CHF/Monat gibt es keinen Grund, es nicht zu testen.
           </p>

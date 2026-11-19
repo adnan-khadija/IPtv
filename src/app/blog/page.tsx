@@ -32,7 +32,7 @@ const articlesDe = [
     slug: "bestes-iptv-schweiz-2026",
     title: "Bestes IPTV Schweiz 2026 — Vergleich & Test",
     excerpt:
-      "Umfassender Vergleich der besten IPTV-Anbieter in der Schweiz 2026. Bildqualität in 4K, Schweizer Sender (SRF, Blue Sport) und Preise im Test.",
+      "Umfassender Vergleich der besten IPTV-Anbieter in der Schweiz 2026. Bildqualität in HD, Schweizer Sender (SRF, Blue Sport) und Preise im Test.",
     date: "2026-11-05",
     readTime: "10 Min.",
     category: "Vergleich",

@@ -14,10 +14,10 @@ const BASE_URL = "https://tvsuisse.ch";
 export const metadata: Metadata = {
   title: { absolute: "IPTV Suisse | Meilleur Abonnement IPTV dès 11.99 CHF" },
   description:
-    "IPTV Suisse Premium : 30 000+ chaînes TV en direct et 90 000+ films & séries. HD/4K sans coupure, activation immédiate. Dès 11.99 CHF/mois.",
+    "IPTV Suisse Premium : 30 000+ chaînes TV en direct et 90 000+ films & séries. HD sans coupure, activation immédiate. Dès 11.99 CHF/mois.",
   keywords: [
     "iptv suisse", "iptv abonnement suisse", "meilleur iptv suisse",
-    "iptv suisse pas cher", "iptv suisse 4k", "abonnement iptv",
+    "iptv suisse pas cher", "iptv suisse hd", "abonnement iptv",
     "iptv genève", "iptv lausanne", "iptv fribourg", "iptv neuchâtel",
     "iptv suisse romande", "tv suisse iptv", "iptv sans coupure",
   ],
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "IPTV Suisse | Meilleur Abonnement IPTV 30 000+ Chaînes",
-    description: "IPTV Suisse Premium : 30 000+ chaînes en direct, 90 000+ films & séries. HD/4K sans coupure. Dès 11.99 CHF/mois.",
+    description: "IPTV Suisse Premium : 30 000+ chaînes en direct, 90 000+ films & séries. HD sans coupure. Dès 11.99 CHF/mois.",
     url: `${BASE_URL}/fr`,
     locale: "fr_CH",
     alternateLocale: "de_CH",
@@ -47,7 +47,7 @@ const pageSchema = {
       "@id": `${BASE_URL}/fr#webpage`,
       url: `${BASE_URL}/fr`,
       name: "IPTV Suisse — Meilleur Abonnement IPTV Premium",
-      description: "IPTV Suisse Premium : 30 000+ chaînes HD/4K et 90 000+ VOD. Activation immédiate, sans coupure.",
+      description: "IPTV Suisse Premium : 30 000+ chaînes HD et 90 000+ VOD. Activation immédiate, sans coupure.",
       inLanguage: "fr-CH",
       isPartOf: { "@id": `${BASE_URL}/#website` },
     },

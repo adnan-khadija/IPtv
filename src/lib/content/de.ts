@@ -114,7 +114,7 @@ export const contentDe = {
     subtitle: "Entdecken Sie unsere große Auswahl an Live-Sendern und den neuesten Filmen & Serien.",
     live: "LIVE",
     moviesTitle: "Aktuelle Filme & Serien (VOD)",
-    moviesSubtitle: "Genießen Sie die neuesten Veröffentlichungen auf Netflix, Disney+, Prime Video & HBO in Ultra HD.",
+    moviesSubtitle: "Genießen Sie die neuesten Veröffentlichungen auf Netflix, Disney+, Prime Video & HBO in HD.",
     tvTitle: "Live-Sender & Plattformen",
     tvSubtitle: "Schweizer Sender und internationale Plattformen in Ihrem Abo:"
   },

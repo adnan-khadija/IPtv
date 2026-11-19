@@ -112,9 +112,9 @@ export const channelCountries: ChannelCountry[] = [
     "prefix": "4K",
     "iso": null,
     "name": {
-      "fr": "4K Ultra HD",
-      "en": "4K Ultra HD",
-      "de": "4K Ultra HD"
+      "fr": "Chaînes HD Premium",
+      "en": "HD Premium Channels",
+      "de": "HD Premium Sender"
     },
     "count": 26,
     "groups": 1

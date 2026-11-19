@@ -114,13 +114,13 @@ export const contentEn = {
     subtitle: "Discover our large selection of live channels and latest movies & series.",
     live: "LIVE",
     moviesTitle: "Recent Movies & Series (VOD)",
-    moviesSubtitle: "Enjoy the latest releases from Netflix, Disney+, Prime Video & HBO in Ultra HD.",
+    moviesSubtitle: "Enjoy the latest releases from Netflix, Disney+, Prime Video & HBO in HD.",
     tvTitle: "Live TV Channels & Platforms",
     tvSubtitle: "Swiss channels and international platforms included in your subscription:"
   },
   whatsappReviews: {
     title: "WhatsApp Customer Reviews",
-    subtitle: "What our satisfied customers say about their StreamVault subscription.",
+    subtitle: "What our satisfied customers say about their TV Suisse subscription.",
     agentName: "Client Support",
     statusOnline: "Online",
     placeholderMessage: "Type a message...",
@@ -146,7 +146,7 @@ export const contentEn = {
         messages: [
           { sender: "client", text: "Hello, I installed the app on my Samsung Smart TV, everything works like a charm." },
           { sender: "agent", text: "Glad to hear! The VOD catalog updates automatically." },
-          { sender: "client", text: "Yes I saw, the Netflix and Disney+ movie list is huge, the kids are super happy. The quality is real 4K!" },
+          { sender: "client", text: "Yes I saw, the Netflix and Disney+ movie list is huge, the kids are super happy. The quality is real HD!" },
           { sender: "agent", text: "Awesome! Enjoy movie night with the family 🍿" }
         ]
       },

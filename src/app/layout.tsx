@@ -13,10 +13,10 @@ export const metadata: Metadata = {
     template: "%s | TV Suisse",
   },
   description:
-    "IPTV Schweiz Premium: 30 000+ Live-TV-Sender und 90 000+ Filme & Serien. HD/4K ohne Unterbrechung, sofortige Aktivierung. Ab 11.99 CHF/Monat.",
+    "IPTV Schweiz Premium: 30 000+ Live-TV-Sender und 90 000+ Filme & Serien. HD ohne Unterbrechung, sofortige Aktivierung. Ab 11.99 CHF/Monat.",
   keywords: [
     "IPTV", "IPTV Schweiz", "IPTV Abo Schweiz", "bestes IPTV Schweiz",
-    "IPTV Schweiz günstig", "IPTV Schweiz 4K", "IPTV Abonnement",
+    "IPTV Schweiz günstig", "IPTV Schweiz HD", "IPTV Abonnement",
     "Schweizer Sender IPTV", "IPTV Zürich", "IPTV Bern", "IPTV Basel",
     "IPTV ohne Unterbrechung", "TV Suisse", "Smart IPTV Schweiz",
     "IPTV Suisse", "meilleur IPTV Suisse", "abonnement IPTV Suisse",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: "TV Suisse IPTV",
     title: "IPTV Schweiz — Premium IPTV-Abonnement | 30 000+ Sender HD",
     description:
-      "30 000+ Live-TV-Sender, 90 000+ Filme & Serien. HD/4K ohne Unterbrechung. Ab 11.99 CHF/Monat. Sofortige Aktivierung via WhatsApp.",
+      "30 000+ Live-TV-Sender, 90 000+ Filme & Serien. HD ohne Unterbrechung. Ab 11.99 CHF/Monat. Sofortige Aktivierung via WhatsApp.",
     images: [
       {
         url: "/og-image.png",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "IPTV Schweiz — Premium IPTV-Abonnement | TV Suisse",
-    description: "30 000+ Live-TV-Sender, 90 000+ VOD. HD/4K ohne Unterbrechung. Ab 11.99 CHF/Monat.",
+    description: "30 000+ Live-TV-Sender, 90 000+ VOD. HD ohne Unterbrechung. Ab 11.99 CHF/Monat.",
     images: ["/og-image.png"],
     creator: "@TVSuisseIPTV",
   },

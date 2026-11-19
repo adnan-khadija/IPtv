@@ -122,7 +122,7 @@ export default function ArticleInstallation() {
           <h2>Prérequis</h2>
           <ul>
             <li>Un <strong>abonnement IPTV actif</strong> (identifiants reçus par email/WhatsApp)</li>
-            <li>Une <strong>connexion Internet stable</strong> (minimum 15 Mbps pour HD, 30 Mbps pour 4K)</li>
+            <li>Une <strong>connexion Internet stable</strong> (minimum 15 Mbps pour la HD)</li>
             <li>Un appareil compatible : Smart TV, box Android, smartphone, etc.</li>
           </ul>
 
@@ -148,7 +148,7 @@ export default function ArticleInstallation() {
             <li>Recherchez <strong>&quot;IBO Player Pro&quot;</strong> ou <strong>&quot;IPTV Smarters&quot;</strong></li>
             <li>Installez l&apos;application</li>
             <li>Ouvrez l&apos;app et entrez vos identifiants Xtream Codes</li>
-            <li>Profitez de vos chaînes en HD/4K !</li>
+            <li>Profitez de vos chaînes en HD !</li>
           </ol>
 
           <h2>Installation sur Android TV / Box Android</h2>

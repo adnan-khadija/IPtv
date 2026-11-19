@@ -119,9 +119,9 @@ export default function ArticleIPTVGuideFr() {
             smartphone, tablette et PC. Pas besoin de matériel spécial.
           </p>
 
-          <h3>4. Qualité d&apos;image HD/4K</h3>
+          <h3>4. Qualité d&apos;image HD</h3>
           <p>
-            Les meilleurs services IPTV en Suisse offrent la qualité HD et 4K Ultra HD, avec des serveurs
+            Les meilleurs services IPTV en Suisse offrent la qualité HD et Full HD, avec des serveurs
             anti-freeze pour une expérience sans coupure.
           </p>
 

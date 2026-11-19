@@ -97,7 +97,7 @@ export default function ArticleIPTVVergleich() {
           <h2>Worauf sollten Sie bei einem Schweizer IPTV-Anbieter achten?</h2>
           <ul>
             <li><strong>Serverstabilität (Anti-Freeze)</strong> — Keine Pufferung bei Live-Sportübertragungen.</li>
-            <li><strong>Schweizer Sender</strong> — SRF 1, SRF zwei, RTS 1, RSI LA 1, Blue Sport und MySports in Full HD und 4K.</li>
+            <li><strong>Schweizer Sender</strong> — SRF 1, SRF zwei, RTS 1, RSI LA 1, Blue Sport und MySports in Full HD.</li>
             <li><strong>Großer VOD-Katalog</strong> — Aktuelle Filme und Serien (Netflix, Disney+, HBO).</li>
             <li><strong>Support über WhatsApp</strong> — Sofortige Hilfe bei Fragen oder der Einrichtung.</li>
             <li><strong>Kostenloser Test</strong> — Ein seriöser Dienst bietet einen unverbindlichen 24h-Test an.</li>

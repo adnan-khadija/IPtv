@@ -41,7 +41,7 @@ const articlesFr = [
     slug: "meilleur-iptv-suisse-2026",
     title: "Meilleur IPTV Suisse 2026 — Comparatif & Avis",
     excerpt:
-      "Comparatif complet des meilleurs abonnements IPTV en Suisse en 2026. Qualité 4K, chaînes suisses (RTS, Blue Sport) et prix.",
+      "Comparatif complet des meilleurs abonnements IPTV en Suisse en 2026. Qualité HD, chaînes suisses (RTS, Blue Sport) et prix.",
     date: "2026-11-05",
     readTime: "9 min",
     category: "Comparatif",

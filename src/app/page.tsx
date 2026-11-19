@@ -14,9 +14,9 @@ const BASE_URL = "https://tvsuisse.ch";
 export const metadata: Metadata = {
   title: { absolute: "IPTV Schweiz | Premium IPTV-Abo ab 11.99 CHF" },
   description:
-    "IPTV Schweiz Premium: 30 000+ Live-TV-Sender und 90 000+ Filme & Serien. HD/4K ohne Unterbrechung, sofortige Aktivierung. Ab 11.99 CHF/Monat.",
+    "IPTV Schweiz Premium: 30 000+ Live-TV-Sender und 90 000+ Filme & Serien. HD ohne Unterbrechung, sofortige Aktivierung. Ab 11.99 CHF/Monat.",
   keywords: [
-    "iptv schweiz", "iptv abo schweiz", "bestes iptv schweiz", "iptv schweiz günstig", "iptv schweiz 4k", "iptv abonnement", "schweizer sender iptv", "iptv zürich", "iptv bern", "iptv basel", "iptv ohne unterbrechung",
+    "iptv schweiz", "iptv abo schweiz", "bestes iptv schweiz", "iptv schweiz günstig", "iptv schweiz hd", "iptv abonnement", "schweizer sender iptv", "iptv zürich", "iptv bern", "iptv basel", "iptv ohne unterbrechung",
   ],
   alternates: {
     canonical: `${BASE_URL}`,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "IPTV Schweiz | Premium IPTV-Abonnement 30 000+ Sender",
-    description: "IPTV Schweiz Premium: 30 000+ Live-Sender, 90 000+ Filme & Serien. HD/4K ohne Unterbrechung. Ab 11.99 CHF/Monat.",
+    description: "IPTV Schweiz Premium: 30 000+ Live-Sender, 90 000+ Filme & Serien. HD ohne Unterbrechung. Ab 11.99 CHF/Monat.",
     url: `${BASE_URL}`,
     locale: "de_CH",
     images: [{ url: `${BASE_URL}/og-image.png`, width: 1200, height: 630, alt: "TV Suisse Premium IPTV" }],
@@ -43,7 +43,7 @@ const pageSchema = {
       "@id": `${BASE_URL}/#webpage`,
       url: `${BASE_URL}`,
       name: "IPTV Schweiz — Premium IPTV-Abonnement",
-      description: "IPTV Schweiz Premium: 30 000+ HD/4K-Sender und 90 000+ VOD. Sofortige Aktivierung, ohne Unterbrechung.",
+      description: "IPTV Schweiz Premium: 30 000+ HD-Sender und 90 000+ VOD. Sofortige Aktivierung, ohne Unterbrechung.",
       inLanguage: "de-CH",
       isPartOf: { "@id": `${BASE_URL}/#website` },
     },

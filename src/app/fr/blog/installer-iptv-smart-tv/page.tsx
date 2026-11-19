@@ -127,7 +127,7 @@ export default function ArticleInstallationFr() {
           <h2>Prérequis</h2>
           <ul>
             <li>Un <strong>abonnement IPTV actif</strong> (identifiants reçus par WhatsApp ou email)</li>
-            <li>Une <strong>connexion Internet stable</strong> (minimum 15 Mbps pour HD, 30 Mbps pour 4K)</li>
+            <li>Une <strong>connexion Internet stable</strong> (minimum 15 Mbps pour la HD)</li>
             <li>Votre Smart TV (Samsung, LG, Sony, Philips, etc.) connectée au réseau</li>
           </ul>
 

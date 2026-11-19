@@ -113,9 +113,9 @@ export default function ArticleIPTVGuide() {
             smartphone, tablette et PC. Pas besoin de matériel spécial.
           </p>
 
-          <h3>4. Qualité d&apos;image HD/4K</h3>
+          <h3>4. Qualité d&apos;image HD</h3>
           <p>
-            Les meilleurs services IPTV en Suisse offrent la qualité HD et 4K Ultra HD, avec des serveurs
+            Les meilleurs services IPTV en Suisse offrent la qualité HD et Full HD, avec des serveurs
             anti-freeze pour une expérience sans coupure.
           </p>
 
@@ -142,7 +142,7 @@ export default function ArticleIPTVGuide() {
           <ul>
             <li><strong>Stabilité des serveurs</strong> — Pas de coupures, surtout lors des événements sportifs</li>
             <li><strong>Nombre de chaînes</strong> — Au minimum 20 000 chaînes pour un bon service</li>
-            <li><strong>Qualité d&apos;image</strong> — HD minimum, idéalement 4K disponible</li>
+            <li><strong>Qualité d&apos;image</strong> — HD et Full HD garantis</li>
             <li><strong>Support client réactif</strong> — Idéalement via WhatsApp pour une réponse rapide</li>
             <li><strong>Test gratuit disponible</strong> — Un bon fournisseur propose un essai de 24h</li>
             <li><strong>Chaînes suisses incluses</strong> — RTS, SRF, RSI, Blue Sport, MySports</li>

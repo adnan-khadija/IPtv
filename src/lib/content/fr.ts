@@ -114,7 +114,7 @@ export const contentFr = {
     subtitle: "Découvrez notre large sélection de chaînes en direct et les derniers films & séries.",
     live: "EN DIRECT",
     moviesTitle: "Films & Séries Récentes (VOD)",
-    moviesSubtitle: "Profitez des dernières nouveautés Netflix, Disney+, Prime Video & HBO en Ultra HD.",
+    moviesSubtitle: "Profitez des dernières nouveautés Netflix, Disney+, Prime Video & HBO en HD.",
     tvTitle: "Chaînes TV & Plateformes en Direct",
     tvSubtitle: "Chaînes suisses et plateformes internationales incluses dans votre abonnement :"
   },
@@ -146,7 +146,7 @@ export const contentFr = {
         messages: [
           { sender: "client", text: "Bonjour, j'ai installé l'application sur ma Smart TV Samsung, tout fonctionne nickel." },
           { sender: "agent", text: "Ravi de l'entendre ! Le catalogue VOD se met à jour automatiquement." },
-          { sender: "client", text: "Oui j'ai vu, la liste de films Netflix et Disney+ est immense, les enfants sont super contents. La qualité est en vrai 4K !" },
+          { sender: "client", text: "Oui j'ai vu, la liste de films Netflix et Disney+ est immense, les enfants sont super contents. La qualité est en vraie HD !" },
           { sender: "agent", text: "Génial ! Bon cinéma à toute la famille 🍿" }
         ]
       },

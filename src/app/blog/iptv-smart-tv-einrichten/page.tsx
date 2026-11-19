@@ -72,7 +72,7 @@ const howToSchemaDe = {
       "@type": "HowToStep",
       position: 4,
       name: "Streaming starten",
-      text: "Die Senderliste lädt sich automatisch. Genießen Sie Live-TV in HD und 4K.",
+      text: "Die Senderliste lädt sich automatisch. Genießen Sie Live-TV in HD.",
     },
   ],
 };
@@ -127,7 +127,7 @@ export default function ArticleSmartTvEinrichten() {
           <h2>Voraussetzungen</h2>
           <ul>
             <li>Ein <strong>aktives IPTV-Abo</strong> mit Zugangsdaten (Host-URL, Benutzername, Passwort)</li>
-            <li>Eine <strong>stabile Internetverbindung</strong> (mindestens 15 Mbit/s für HD, 30 Mbit/s für 4K)</li>
+            <li>Eine <strong>stabile Internetverbindung</strong> (mindestens 15 Mbit/s für HD)</li>
             <li>Ein Smart TV oder TV-Stick am WLAN oder LAN</li>
           </ul>
 
