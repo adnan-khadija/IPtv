@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
 
+  experimental: {
+    cpus: 1,
+  },
+
   // NOTE: next.config redirects() and server-side redirect() are not supported
   // by output: "export".
 };
