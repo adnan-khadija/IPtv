@@ -9,6 +9,10 @@ export const metadata: Metadata = {
   keywords: ["IPTV Support Schweiz", "IPTV Kontakt", "IPTV WhatsApp", "IPTV Kundendienst Schweiz"],
   alternates: {
     canonical: `${BASE_URL}/contact`,
+    languages: {
+      "de-CH": `${BASE_URL}/contact`,
+      "fr-CH": `${BASE_URL}/fr/contact`,
+    },
   },
   openGraph: {
     title: "Kontakt | 24/7 IPTV Schweiz Support",
@@ -24,8 +28,8 @@ const pageSchema = {
   "@type": "ContactPage",
   "@id": `${BASE_URL}/contact#webpage`,
   url: `${BASE_URL}/contact`,
-  name: "Kontakt — StreamVault Support",
-  description: "Support rund um die Uhr via WhatsApp für StreamVault IPTV Schweiz.",
+  name: "Kontakt — TV Suisse Support",
+  description: "Support rund um die Uhr via WhatsApp für TV Suisse IPTV Schweiz.",
   inLanguage: "de-CH",
   isPartOf: { "@id": `${BASE_URL}/#website` },
 };

@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   keywords: ["IPTV Senderliste", "IPTV Sender Schweiz", "Senderliste IPTV", "IPTV Kanäle Liste", "IPTV Länder"],
   alternates: {
     canonical: `${BASE_URL}/channels`,
+    languages: {
+      "de-CH": `${BASE_URL}/channels`,
+      "fr-CH": `${BASE_URL}/fr/channels`,
+    },
   },
   openGraph: {
     title: "IPTV Senderliste",

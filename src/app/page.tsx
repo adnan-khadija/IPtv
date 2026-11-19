@@ -20,13 +20,17 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: `${BASE_URL}`,
+    languages: {
+      "de-CH": `${BASE_URL}`,
+      "fr-CH": `${BASE_URL}/fr`,
+    },
   },
   openGraph: {
     title: "IPTV Schweiz | Premium IPTV-Abonnement 30 000+ Sender",
     description: "IPTV Schweiz Premium: 30 000+ Live-Sender, 90 000+ Filme & Serien. HD/4K ohne Unterbrechung. Ab 11.99 CHF/Monat.",
     url: `${BASE_URL}`,
     locale: "de_CH",
-    images: [{ url: `${BASE_URL}/og-image.png`, width: 1200, height: 630, alt: "StreamVault Premium IPTV" }],
+    images: [{ url: `${BASE_URL}/og-image.png`, width: 1200, height: 630, alt: "TV Suisse Premium IPTV" }],
   },
 };
 
@@ -45,7 +49,7 @@ const pageSchema = {
     },
     {
       "@type": "ItemList",
-      name: "TV Schweiz IPTV-Angebote",
+      name: "TV Suisse IPTV-Angebote",
       description: "Verfügbare Premium-IPTV-Abonnements in der Schweiz",
       itemListElement: [
         {
@@ -55,7 +59,7 @@ const pageSchema = {
           price: "11.99",
           priceCurrency: "CHF",
           availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "TV Schweiz" },
+          seller: { "@type": "Organization", name: "TV Suisse" },
         },
         {
           "@type": "Offer",
@@ -64,7 +68,7 @@ const pageSchema = {
           price: "19.99",
           priceCurrency: "CHF",
           availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "TV Schweiz" },
+          seller: { "@type": "Organization", name: "TV Suisse" },
         },
         {
           "@type": "Offer",
@@ -73,7 +77,7 @@ const pageSchema = {
           price: "30.99",
           priceCurrency: "CHF",
           availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "TV Schweiz" },
+          seller: { "@type": "Organization", name: "TV Suisse" },
         },
         {
           "@type": "Offer",
@@ -82,7 +86,7 @@ const pageSchema = {
           price: "45.99",
           priceCurrency: "CHF",
           availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "TV Schweiz" },
+          seller: { "@type": "Organization", name: "TV Suisse" },
         },
       ],
     },
