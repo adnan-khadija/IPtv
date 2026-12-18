@@ -10,6 +10,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://tvsuisse.ch/sitemap.xml',
+    sitemap: 'https://www.tvsuisse.ch/sitemap.xml',
   };
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { usePathname } from "next/navigation";
 import { Play, Tv, Film, Star } from "lucide-react";
 
 interface ChannelItem {
@@ -53,7 +54,7 @@ const VOD_DATA: VodItem[] = [
   { title: "Dune: Part Two", image: "/films/dunepart2.png", rating: "4.9", genre: "Action, Sci-Fi", year: "2024", platform: "Cinema" },
   { title: "Interstellar", image: "/films/interstellar.png", rating: "4.9", genre: "Sci-Fi, Adventure", year: "2014", platform: "Paramount" },
   { title: "House of the Dragon", image: "/films/hoseOfDragon.png", rating: "4.8", genre: "Drama, Fantasy", year: "2024", platform: "HBO Max" },
-  { title: "Gladiator II", image: "/films/gladiator2.png", rating: "4.7", genre: "Action, Drama", year: "2024", platform: "Cinema" },
+  { title: "Gladiator II", image: "/films/Gladiator2.png", rating: "4.7", genre: "Action, Drama", year: "2024", platform: "Cinema" },
   { title: "The Last of Us", image: "/films/theLastOfUs.png", rating: "4.8", genre: "Action, Adventure", year: "2023", platform: "HBO Max" },
   { title: "Stranger Things", image: "/films/strangerThings.png", rating: "4.9", genre: "Drama, Fantasy", year: "2024", platform: "Netflix" },
   { title: "Wednesday", image: "/films/wednesday.png", rating: "4.6", genre: "Comedy, Fantasy", year: "2022", platform: "Netflix" },
@@ -74,6 +75,8 @@ interface ChannelsAndVODProps {
 }
 
 export default function ChannelsAndVOD({ content }: ChannelsAndVODProps) {
+  const pathname = usePathname() || "";
+  const isFrench = pathname.startsWith("/fr");
   if (!content) return null;
   const c = content;
 
@@ -151,7 +154,11 @@ export default function ChannelsAndVOD({ content }: ChannelsAndVODProps) {
                       /* eslint-disable-next-line @next/next/no-img-element */
                       <img
                         src={chan.logoSrc}
-                        alt={`${chan.name} logo`}
+                        alt={
+                          isFrench
+                            ? `Logo de la chaîne ${chan.name} sur TV Suisse IPTV`
+                            : `Senderlogo ${chan.name} bei TV Suisse IPTV`
+                        }
                         className="w-full h-full object-contain p-1.5"
                         loading="lazy"
                       />
@@ -205,7 +212,11 @@ export default function ChannelsAndVOD({ content }: ChannelsAndVODProps) {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={movie.image}
-                    alt={movie.title}
+                    alt={
+                      isFrench
+                        ? `Affiche de ${movie.title} (${movie.year}) — ${movie.genre} en HD sur TV Suisse`
+                        : `Filmplakat ${movie.title} (${movie.year}) — ${movie.genre} in HD bei TV Suisse`
+                    }
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     loading="lazy"
                   />

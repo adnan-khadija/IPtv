@@ -23,19 +23,25 @@ export interface ChannelsBrowserStrings {
 const MAX_RESULTS = 300;
 
 /** Self-hosted SVG flag, or a neutral globe for non-country groups (4K, EXYU, KU). */
-function Flag({ c, size }: { c: ChannelCountry; size: string }) {
+function Flag({ c, lang, size }: { c: ChannelCountry; lang: "fr" | "en" | "de"; size: string }) {
   if (!c.iso) {
     return (
-      <span className={`${size} rounded-[3px] bg-white/10 ring-1 ring-white/15 flex items-center justify-center`}>
+      <span className={`${size} rounded-[3px] bg-white/10 ring-1 ring-white/15 flex items-center justify-center`} aria-hidden="true">
         <Globe size={14} className="text-gray-300" />
       </span>
     );
   }
+  const altText =
+    lang === "fr"
+      ? `Drapeau ${c.name.fr} — Chaînes IPTV ${c.name.fr}`
+      : lang === "de"
+        ? `Flagge ${c.name.de} — IPTV Sender ${c.name.de}`
+        : `${c.name.en} flag — ${c.name.en} IPTV channels`;
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={`/flags/${c.iso}.svg`}
-      alt=""
+      alt={altText}
       loading="lazy"
       className={`${size} rounded-[3px] object-cover shadow-md ring-1 ring-white/15`}
     />
@@ -116,7 +122,7 @@ export default function ChannelsBrowser({
               onClick={() => selectCountry(c)}
               className="group flex items-center gap-3 text-left rounded-xl bg-[#141414] border border-white/5 p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--color-accent)]/40 hover:bg-[#1a1a1a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]"
             >
-              <Flag c={c} size="w-9 h-6 shrink-0" />
+              <Flag c={c} lang={lang} size="w-9 h-6 shrink-0" />
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-bold text-white truncate group-hover:text-[var(--color-accent)] transition-colors">
                   {c.name[lang]}
@@ -145,7 +151,7 @@ export default function ChannelsBrowser({
       </button>
 
       <div className="flex items-center gap-4 mb-6">
-        <Flag c={selected} size="w-14 h-10 shrink-0" />
+        <Flag c={selected} lang={lang} size="w-14 h-10 shrink-0" />
         <div className="min-w-0">
           <h2 className="text-2xl sm:text-3xl font-black font-title text-white uppercase tracking-tight truncate">
             {selected.name[lang]}

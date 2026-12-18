@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { usePathname } from "next/navigation";
 import type { SVGProps } from "react";
 
 const WHATSAPP_NUMBER = "212699105831";
@@ -18,6 +19,43 @@ const InstagramIcon = (props: SVGProps<SVGSVGElement>) => (
 );
 
 export default function ContactContent() {
+  const pathname = usePathname() || "";
+  const isFrench = pathname.startsWith("/fr");
+
+  const copy = isFrench
+    ? {
+      badge: "Support disponible 24h/24 et 7j/7",
+      titlePrefix: "Contactez-nous sur ",
+      subtitle:
+        "Notre équipe répond en moins de 2 minutes. Posez vos questions, commandez ou obtenez de l'aide directement sur WhatsApp.",
+      supportTitle: "TV Suisse Support",
+      waPrefill: "Bonjour, j'ai une question concernant vos offres IPTV.",
+      waBtn: "Nous contacter sur WhatsApp",
+      igTitle: "TV Suisse Instagram",
+      igBtn: "Suivez-nous sur Instagram",
+      stats: [
+        { value: "< 2 Min", label: "Temps de réponse" },
+        { value: "24/7", label: "Disponibilité" },
+        { value: "100%", label: "Satisfaction" },
+      ],
+    }
+    : {
+      badge: "Support rund um die Uhr (24/7)",
+      titlePrefix: "Kontaktieren Sie uns auf ",
+      subtitle:
+        "Unser Team antwortet in unter 2 Minuten. Stellen Sie Fragen, bestellen Sie oder erhalten Sie Hilfe direkt über WhatsApp.",
+      supportTitle: "TV Suisse Support",
+      waPrefill: "Hallo, ich habe eine Frage zu Ihren IPTV-Angeboten.",
+      waBtn: "Uns auf WhatsApp kontaktieren",
+      igTitle: "TV Suisse Instagram",
+      igBtn: "Folge uns auf Instagram",
+      stats: [
+        { value: "< 2 Min", label: "Antwortzeit" },
+        { value: "24/7", label: "Verfügbarkeit" },
+        { value: "100%", label: "Zufriedenheit" },
+      ],
+    };
+
   return (
     <div className="min-h-screen flex items-center justify-center pt-24 pb-20 relative overflow-hidden">
       {/* Background */}
@@ -33,7 +71,7 @@ export default function ContactContent() {
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#25D366]/30 bg-[#25D366]/10 text-sm font-semibold text-[#25D366] uppercase tracking-widest mb-8"
         >
           <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
-          Support rund um die Uhr (24/7)
+          {copy.badge}
         </motion.div>
 
         {/* Title */}
@@ -43,7 +81,7 @@ export default function ContactContent() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="text-4xl sm:text-5xl font-black text-white mb-4 leading-tight"
         >
-          Kontaktieren Sie uns auf{" "}
+          {copy.titlePrefix}
           <span style={{ color: "#25D366" }}>WhatsApp</span>
         </motion.h1>
 
@@ -53,7 +91,7 @@ export default function ContactContent() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lg text-gray-400 mb-10 max-w-sm mx-auto"
         >
-          Unser Team antwortet in unter 2 Minuten. Stellen Sie Fragen, bestellen Sie oder erhalten Sie Hilfe direkt über WhatsApp.
+          {copy.subtitle}
         </motion.p>
 
         {/* WhatsApp Card */}
@@ -67,19 +105,19 @@ export default function ContactContent() {
             <WhatsAppIcon className="w-10 h-10 text-[#25D366]" />
           </div>
 
-          <p className="text-white font-bold text-xl mb-1">StreamVault Support</p>
+          <p className="text-white font-bold text-xl mb-1">{copy.supportTitle}</p>
           <p className="text-gray-500 text-sm mb-6">+{WHATSAPP_NUMBER.replace(/(\d{3})(\d{2})(\d{2})(\d{2})(\d{3})(\d{3})/, "$1 $2 $3 $4 $5 $6")}</p>
 
           <a
-            id="whatsapp-contact-btn-de"
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hallo, ich habe eine Frage zu Ihren IPTV-Angeboten.")}`}
+            id={isFrench ? "whatsapp-contact-btn-fr" : "whatsapp-contact-btn-de"}
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(copy.waPrefill)}`}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-3 w-full py-4 px-6 rounded-xl font-bold text-lg text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(37,211,102,0.35)]"
             style={{ background: "linear-gradient(135deg, #25D366 0%, #128C7E 100%)" }}
           >
             <WhatsAppIcon className="w-6 h-6" />
-            Uns auf WhatsApp kontaktieren
+            {copy.waBtn}
           </a>
         </motion.div>
 
@@ -94,19 +132,19 @@ export default function ContactContent() {
             <InstagramIcon className="w-10 h-10 text-[#E1306C]" />
           </div>
 
-          <p className="text-white font-bold text-xl mb-1">StreamVault Instagram</p>
+          <p className="text-white font-bold text-xl mb-1">{copy.igTitle}</p>
           <p className="text-gray-500 text-sm mb-6">@streamvault911</p>
 
           <a
             id="instagram-contact-btn"
-            href="https://www.instagram.com/streamvault911/"
+            href="https://www.instagram.com/tvsuisse911/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-3 w-full py-4 px-6 rounded-xl font-bold text-lg text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(225,48,108,0.35)]"
             style={{ background: "linear-gradient(135deg, #E1306C 0%, #833AB4 100%)" }}
           >
             <InstagramIcon className="w-6 h-6" />
-            Folge uns auf Instagram
+            {copy.igBtn}
           </a>
         </motion.div>
 
@@ -117,11 +155,7 @@ export default function ContactContent() {
           transition={{ duration: 0.5, delay: 0.4 }}
           className="grid grid-cols-3 gap-4 text-center"
         >
-          {[
-            { value: "< 2 Min", label: "Antwortzeit" },
-            { value: "24/7", label: "Verfügbarkeit" },
-            { value: "100%", label: "Zufriedenheit" },
-          ].map((stat) => (
+          {copy.stats.map((stat) => (
             <div key={stat.label} className="bg-white/5 rounded-xl p-4 border border-white/5">
               <p className="text-[#25D366] font-black text-xl">{stat.value}</p>
               <p className="text-gray-500 text-xs mt-1">{stat.label}</p>

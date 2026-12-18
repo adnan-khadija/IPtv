@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, MessageCircle, Maximize2, X, ShieldCheck, ZoomIn, CheckCheck } from "lucide-react";
 
@@ -28,6 +29,8 @@ interface WhatsAppReviewsProps {
 }
 
 export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
+  const pathname = usePathname() || "";
+  const isFrench = pathname.startsWith("/fr");
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState(1);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
@@ -139,7 +142,7 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
                   <div>
                     <div className="flex items-center gap-1.5">
                       <h3 className="text-sm font-semibold text-white tracking-wide">
-                        StreamVault Support
+                        TV Suisse Support
                       </h3>
                       <ShieldCheck size={14} className="text-emerald-400 fill-emerald-400/20" />
                     </div>
@@ -154,7 +157,8 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
                   <button
                     onClick={() => setLightboxOpen(true)}
                     className="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-colors"
-                    title="Agrandir la capture d'écran"
+                    title={c.enlargeCapture ?? (isFrench ? "Agrandir la capture d'écran" : "Screenshot vergrößern")}
+                    aria-label={c.enlargeCapture ?? (isFrench ? "Agrandir la capture d'écran" : "Screenshot vergrößern")}
                   >
                     <ZoomIn size={16} />
                   </button>
@@ -178,7 +182,11 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
                     <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 max-h-[480px] sm:max-h-[540px]">
                       <img
                         src={SCREENSHOTS[current]}
-                        alt={`Capture d'écran WhatsApp ${current + 1}`}
+                        alt={
+                          isFrench
+                            ? `Avis client TV Suisse sur WhatsApp — Capture d'écran vérifiée ${current + 1}`
+                            : `TV Suisse Kundenbewertung auf WhatsApp — Verifizierter Screenshot ${current + 1}`
+                        }
                         className="w-auto h-auto max-h-[480px] sm:max-h-[540px] max-w-full object-contain mx-auto block"
                       />
 
@@ -212,7 +220,7 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
               <button
                 onClick={prev}
                 className="w-10 h-10 rounded-full border border-white/10 bg-white/5 flex items-center justify-center text-gray-300 hover:text-white hover:border-emerald-500/50 hover:bg-emerald-500/10 transition-all"
-                aria-label="Capture précédente"
+                aria-label={isFrench ? "Capture précédente" : "Vorheriger Screenshot"}
               >
                 <ChevronLeft size={20} />
               </button>
@@ -228,11 +236,15 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
                         ? "w-10 h-10 border-emerald-500 scale-105 shadow-md shadow-emerald-500/20"
                         : "w-8 h-8 border-white/10 opacity-50 hover:opacity-100 hover:border-white/30"
                     }`}
-                    aria-label={`Aller à la capture ${i + 1}`}
+                    aria-label={isFrench ? `Aller à la capture ${i + 1}` : `Zu Screenshot ${i + 1} wechseln`}
                   >
                     <img
                       src={src}
-                      alt={`Miniature ${i + 1}`}
+                      alt={
+                        isFrench
+                          ? `Aperçu de la capture d'écran avis WhatsApp ${i + 1}`
+                          : `Vorschau WhatsApp Kundenbewertung Screenshot ${i + 1}`
+                      }
                       className="w-full h-full object-cover"
                     />
                   </button>
@@ -242,7 +254,7 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
               <button
                 onClick={next}
                 className="w-10 h-10 rounded-full border border-white/10 bg-white/5 flex items-center justify-center text-gray-300 hover:text-white hover:border-emerald-500/50 hover:bg-emerald-500/10 transition-all"
-                aria-label="Capture suivante"
+                aria-label={isFrench ? "Capture suivante" : "Nächster Screenshot"}
               >
                 <ChevronRight size={20} />
               </button>
@@ -269,7 +281,7 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
               <button
                 onClick={() => setLightboxOpen(false)}
                 className="absolute -top-12 right-0 p-2 text-white/70 hover:text-white bg-white/10 hover:bg-white/20 rounded-full transition-colors"
-                aria-label="Fermer"
+                aria-label={isFrench ? "Fermer" : "Schließen"}
               >
                 <X size={24} />
               </button>
@@ -284,7 +296,11 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
               >
                 <img
                   src={SCREENSHOTS[current]}
-                  alt={`Capture grand format ${current + 1}`}
+                  alt={
+                    isFrench
+                      ? `Avis client TV Suisse sur WhatsApp en grand format — Capture ${current + 1}`
+                      : `TV Suisse Kundenbewertung auf WhatsApp Großansicht — Screenshot ${current + 1}`
+                  }
                   className="max-h-[80vh] w-auto max-w-full object-contain block mx-auto"
                 />
               </motion.div>
@@ -295,7 +311,7 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
                   <button
                     onClick={prev}
                     className="p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
-                    aria-label="Précédent"
+                    aria-label={isFrench ? "Précédent" : "Zurück"}
                   >
                     <ChevronLeft size={24} />
                   </button>
@@ -305,7 +321,7 @@ export default function WhatsAppReviews({ content }: WhatsAppReviewsProps) {
                   <button
                     onClick={next}
                     className="p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
-                    aria-label="Suivant"
+                    aria-label={isFrench ? "Suivant" : "Weiter"}
                   >
                     <ChevronRight size={24} />
                   </button>

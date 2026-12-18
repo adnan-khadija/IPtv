@@ -15,28 +15,30 @@ export default function Navbar() {
   const t = isFrench ? contentFr.nav : contentDe.nav;
 
   const navLinks = [
-    { href: isFrench ? "/fr" : "/", label: t.home, icon: Home },
-    { href: isFrench ? "/fr/channels" : "/channels", label: t.channels, icon: Tv },
-    { href: isFrench ? "/fr/blog" : "/blog", label: "Blog", icon: BookOpen },
-    { href: isFrench ? "/fr#faq" : "/#faq", label: t.faq, icon: HelpCircle },
-    { href: isFrench ? "/fr/contact" : "/contact", label: t.contact, icon: MessageCircle },
+    { href: isFrench ? "/fr/" : "/", label: t.home, icon: Home },
+    { href: isFrench ? "/fr/channels/" : "/channels/", label: t.channels, icon: Tv },
+    { href: isFrench ? "/fr/blog/" : "/blog/", label: "Blog", icon: BookOpen },
+    { href: isFrench ? "/fr/#faq" : "/#faq", label: t.faq, icon: HelpCircle },
+    { href: isFrench ? "/fr/contact/" : "/contact/", label: t.contact, icon: MessageCircle },
   ];
 
   // Specific article cross-language mapping
   const articleMap: Record<string, { de: string; fr: string }> = {
-    "iptv-suisse-guide-complet": { de: "/blog/iptv-schweiz-komplett-anleitung", fr: "/fr/blog/iptv-suisse-guide-complet" },
-    "iptv-schweiz-komplett-anleitung": { de: "/blog/iptv-schweiz-komplett-anleitung", fr: "/fr/blog/iptv-suisse-guide-complet" },
-    "meilleur-iptv-suisse-2026": { de: "/blog/bestes-iptv-schweiz-2026", fr: "/fr/blog/meilleur-iptv-suisse-2026" },
-    "bestes-iptv-schweiz-2026": { de: "/blog/bestes-iptv-schweiz-2026", fr: "/fr/blog/meilleur-iptv-suisse-2026" },
-    "installer-iptv-smart-tv": { de: "/blog/iptv-smart-tv-einrichten", fr: "/fr/blog/installer-iptv-smart-tv" },
-    "iptv-smart-tv-einrichten": { de: "/blog/iptv-smart-tv-einrichten", fr: "/fr/blog/installer-iptv-smart-tv" },
+    "iptv-suisse-guide-complet": { de: "/blog/iptv-schweiz-komplett-anleitung/", fr: "/fr/blog/iptv-suisse-guide-complet/" },
+    "iptv-schweiz-komplett-anleitung": { de: "/blog/iptv-schweiz-komplett-anleitung/", fr: "/fr/blog/iptv-suisse-guide-complet/" },
+    "meilleur-iptv-suisse-2026": { de: "/blog/bestes-iptv-schweiz-2026/", fr: "/fr/blog/meilleur-iptv-suisse-2026/" },
+    "bestes-iptv-schweiz-2026": { de: "/blog/bestes-iptv-schweiz-2026/", fr: "/fr/blog/meilleur-iptv-suisse-2026/" },
+    "installer-iptv-smart-tv": { de: "/blog/iptv-smart-tv-einrichten/", fr: "/fr/blog/installer-iptv-smart-tv/" },
+    "iptv-smart-tv-einrichten": { de: "/blog/iptv-smart-tv-einrichten/", fr: "/fr/blog/installer-iptv-smart-tv/" },
   };
 
   const currentSlug = pathname.split("/").filter(Boolean).pop() || "";
   const mapped = articleMap[currentSlug];
 
-  let deTarget = mapped ? mapped.de : (pathname.replace(/^\/fr(\/|$)/, "/") || "/");
-  let frTarget = mapped ? mapped.fr : (pathname.startsWith("/fr") ? pathname : `/fr${pathname === "/" ? "" : pathname}`);
+  const normalizedDe = pathname.replace(/^\/fr(\/|$)/, "/") || "/";
+  const deTarget = mapped ? mapped.de : (normalizedDe.endsWith("/") ? normalizedDe : `${normalizedDe}/`);
+  const rawFr = pathname.startsWith("/fr") ? pathname : `/fr${pathname === "/" ? "/" : pathname}`;
+  const frTarget = mapped ? mapped.fr : (rawFr.endsWith("/") ? rawFr : `${rawFr}/`);
 
   return (
     <>
@@ -54,7 +56,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
-            <Link href={isFrench ? "/fr" : "/"} className="flex items-center gap-2 group">
+            <Link href={isFrench ? "/fr/" : "/"} className="flex items-center gap-2 group">
               <svg className="w-8 h-8 text-[var(--color-accent)] fill-[var(--color-accent)]/10 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="2" y="5" width="20" height="14" rx="2.5" stroke="currentColor" strokeWidth="2" />
                 <path d="M17 2H7L12 5L17 2Z" fill="currentColor"/>
@@ -102,7 +104,7 @@ export default function Navbar() {
               </div>
 
               <Link
-                href={isFrench ? "/fr#pricing" : "/#pricing"}
+                href={isFrench ? "/fr/#pricing" : "/#pricing"}
                 className="flex items-center gap-1.5 px-6 py-2 text-sm font-bold text-white rounded bg-[var(--color-accent)] hover:bg-[#b20710] shadow-lg glow-red-hover transition-all duration-200"
               >
                 {t.getStarted} <ChevronRight size={14} />
@@ -165,7 +167,7 @@ export default function Navbar() {
                 })}
                 <div className="mt-3 pt-3 border-t border-white/10 flex flex-col gap-2">
                   <Link
-                    href={isFrench ? "/fr#pricing" : "/#pricing"}
+                    href={isFrench ? "/fr/#pricing" : "/#pricing"}
                     onClick={() => setMobileOpen(false)}
                     className="flex items-center justify-center gap-1.5 px-5 py-3 text-sm font-bold text-white rounded bg-[var(--color-accent)]"
                   >

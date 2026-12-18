@@ -12,7 +12,7 @@ export const contentFr = {
     promoBanner: "🔥 -45% sur tous les abonnements IPTV — Offre limitée 🔥",
   },
   hero: {
-    title: "IPTV Suisse : Le Meilleur Abonnement TV",
+    title: "IPTV Suisse : Votre Abonnement TV Premium",
     subtitle: "IPTV Suisse nouvelle génération : accédez à plus de 30 000 chaînes TV en direct et 90 000 films & séries en VOD. Haute qualité d'image, serveurs stables, sans coupure. Déjà plus de 50 000 clients satisfaits.",
     cta1: "🔥 Commander l'Abo 12 Mois",
     cta2: "Test gratuit",
@@ -98,7 +98,7 @@ export const contentFr = {
         q: "Avez-vous les bouquets sports et chaînes suisses ?",
         a: "Absolument. L'abonnement IPTV inclut toutes les chaînes suisses (RTS, SRF, RSI, Blue Sports, MySports), ainsi que les bouquets sportifs complets français, internationaux, et les PPV (Canal+, RMC, BeIN, etc.)."
       }
-,
+      ,
       {
         q: "Comment puis-je payer mon abonnement ?",
         a: "Nous acceptons PayPal ainsi que les cartes bancaires (Visa, Mastercard). Un paiement unique, sans prélèvement automatique ni engagement."
@@ -178,7 +178,7 @@ export const contentFr = {
     message: "Bonjour, j'ai une question concernant vos offres IPTV.",
   },
   channelsPage: {
-    title: "Liste des Chaînes",
+    title: "Liste des Chaînes IPTV par Pays",
     subtitle: "Parcourez toutes les chaînes incluses dans votre abonnement, pays par pays. Cliquez sur un pays pour découvrir ses chaînes.",
     channels: "chaînes",
     categories: "catégories",

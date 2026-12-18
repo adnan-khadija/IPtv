@@ -62,13 +62,23 @@ export default function Hero({ content, pricing }: HeroProps) {
     const section = sectionRef.current;
     if (!section) return;
 
+    // Skip 27MB background video on mobile, reduced-motion, or data-saver mode
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    if (
+      window.innerWidth < 768 ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      conn?.saveData
+    ) {
+      return;
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries[0].isIntersecting) {
           // Create and append the video element dynamically
           const video = document.createElement("video");
           video.className =
-            "absolute inset-0 z-0 h-full w-full object-cover object-center opacity-40";
+            "absolute inset-0 z-[1] h-full w-full object-cover object-center opacity-40";
           video.src = "/hero.mp4";
           video.autoplay = true;
           video.muted = true;
@@ -76,10 +86,6 @@ export default function Hero({ content, pricing }: HeroProps) {
           video.playsInline = true;
           video.setAttribute("aria-hidden", "true");
           video.setAttribute("tabindex", "-1");
-          // Respect reduced-motion preference
-          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-            return;
-          }
           section.prepend(video);
           videoRef.current = video;
           observer.disconnect();
@@ -106,8 +112,8 @@ export default function Hero({ content, pricing }: HeroProps) {
       />
       
       {/* Dark gradient fade at bottom */}
-      <div className="absolute inset-0 z-0 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent" />
-      <div className="absolute inset-0 z-0 bg-gradient-to-r from-[#050505] via-[#050505]/50 to-transparent" />
+      <div className="absolute inset-0 z-[2] bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent" />
+      <div className="absolute inset-0 z-[2] bg-gradient-to-r from-[#050505] via-[#050505]/50 to-transparent" />
       
       {/* Accent glow */}
       <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-[var(--color-accent)]/20 rounded-full blur-[120px] animate-pulse" />
@@ -118,7 +124,7 @@ export default function Hero({ content, pricing }: HeroProps) {
         <motion.h1
           custom={1}
           variants={fadeUp}
-          initial="hidden"
+          initial={false}
           animate="visible"
           className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black font-title tracking-tighter leading-[1.1] mb-6 text-white uppercase drop-shadow-2xl"
         >

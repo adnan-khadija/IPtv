@@ -28,16 +28,16 @@ export default function Footer() {
 
   const footerLinks = {
     product: [
-      { label: c.nav.home, href: isFrench ? "/fr" : "/" },
-      { label: c.nav.channels, href: isFrench ? "/fr/channels" : "/channels" },
-      { label: "Blog", href: isFrench ? "/fr/blog" : "/blog" },
-      { label: c.nav.faq, href: isFrench ? "/fr#faq" : "/#faq" },
-      { label: c.nav.contact, href: isFrench ? "/fr/contact" : "/contact" },
+      { label: c.nav.home, href: isFrench ? "/fr/" : "/" },
+      { label: c.nav.channels, href: isFrench ? "/fr/channels/" : "/channels/" },
+      { label: "Blog", href: isFrench ? "/fr/blog/" : "/blog/" },
+      { label: c.nav.faq, href: isFrench ? "/fr/#faq" : "/#faq" },
+      { label: c.nav.contact, href: isFrench ? "/fr/contact/" : "/contact/" },
     ],
     legal: [
-      { label: c.footer.terms, href: "/terms" },
-      { label: c.footer.privacy, href: "/privacy" },
-      { label: c.footer.refund, href: "/refund" },
+      { label: c.footer.terms, href: isFrench ? "/fr/terms/" : "/terms/" },
+      { label: c.footer.privacy, href: isFrench ? "/fr/privacy/" : "/privacy/" },
+      { label: c.footer.refund, href: isFrench ? "/fr/refund/" : "/refund/" },
     ],
   };
 
@@ -47,7 +47,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <Link href={isFrench ? "/fr" : "/"} className="flex items-center gap-2 mb-4 group">
+            <Link href={isFrench ? "/fr/" : "/"} className="flex items-center gap-2 mb-4 group">
               <svg className="w-8 h-8 text-[var(--color-accent)] fill-[var(--color-accent)]/10 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="2" y="5" width="20" height="14" rx="2.5" stroke="currentColor" strokeWidth="2" />
                 <path d="M17 2H7L12 5L17 2Z" fill="currentColor"/>
@@ -73,7 +73,7 @@ export default function Footer() {
                 WhatsApp
               </a>
               <a
-                href="https://www.instagram.com/streamvault911/"
+                href="https://www.instagram.com/tvsuisse911/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Folge uns auf Instagram"
@@ -87,7 +87,7 @@ export default function Footer() {
 
           {/* Links */}
           <div>
-            <h4 className="text-sm font-bold text-white mb-4 uppercase tracking-wider">{c.footer.quickLinks}</h4>
+            <h2 className="text-sm font-bold text-white mb-4 uppercase tracking-wider">{c.footer.quickLinks}</h2>
             <ul className="space-y-3">
               {footerLinks.product.map((link) => (
                 <li key={link.label}>
@@ -103,7 +103,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-sm font-bold text-white mb-4 uppercase tracking-wider">{c.footer.legal}</h4>
+            <h2 className="text-sm font-bold text-white mb-4 uppercase tracking-wider">{c.footer.legal}</h2>
             <ul className="space-y-3">
               {footerLinks.legal.map((link) => (
                 <li key={link.label}>

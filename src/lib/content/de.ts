@@ -12,7 +12,7 @@ export const contentDe = {
     promoBanner: "🔥 -45% auf alle IPTV-Abonnements — Befristetes Angebot 🔥",
   },
   hero: {
-    title: "IPTV Schweiz: Das Beste TV-Abonnement",
+    title: "IPTV Schweiz: Ihr Premium TV-Abonnement",
     subtitle: "IPTV Schweiz der neuen Generation: über 30 000 Live-TV-Sender und 90 000 Filme & Serien on demand. Hohe Bildqualität, stabile Server, ohne Unterbrechung. Bereits über 50 000 zufriedene Kunden.",
     cta1: "🔥 12-Monats-Abo bestellen",
     cta2: "Kostenloser Test",
@@ -98,7 +98,7 @@ export const contentDe = {
         q: "Haben Sie Sportpakete und Schweizer Sender?",
         a: "Absolut. Das IPTV-Abonnement umfasst alle Schweizer Sender (SRF, RTS, RSI, Blue Sports, MySports) sowie vollständige französische und internationale Sportpakete und PPV (Canal+, RMC, BeIN usw.)."
       }
-,
+      ,
       {
         q: "Wie kann ich mein Abonnement bezahlen?",
         a: "Wir akzeptieren PayPal sowie Kreditkarten (Visa, Mastercard). Eine einmalige Zahlung, ohne automatische Verlängerung und ohne Vertragsbindung."
@@ -178,7 +178,7 @@ export const contentDe = {
     message: "Hallo, ich habe eine Frage zu Ihren IPTV-Angeboten.",
   },
   channelsPage: {
-    title: "Senderliste",
+    title: "IPTV Senderliste nach Ländern",
     subtitle: "Durchsuchen Sie alle in Ihrem Abo enthaltenen Sender, Land für Land. Klicken Sie auf ein Land, um seine Sender zu entdecken.",
     channels: "Sender",
     categories: "Kategorien",

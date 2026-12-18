@@ -1,8 +1,10 @@
 "use client";
 
 import type { SVGProps } from "react";
+import { usePathname } from "next/navigation";
 import { waLink } from "@/lib/whatsapp";
 import { contentDe } from "@/lib/content/de";
+import { contentFr } from "@/lib/content/fr";
 
 const WhatsAppIcon = (props: SVGProps<SVGSVGElement>) => (
   <svg {...props} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -11,7 +13,9 @@ const WhatsAppIcon = (props: SVGProps<SVGSVGElement>) => (
 );
 
 export default function WhatsAppButton() {
-  const fab = contentDe.whatsappFab;
+  const pathname = usePathname() || "";
+  const isFrench = pathname.startsWith("/fr");
+  const fab = isFrench ? contentFr.whatsappFab : contentDe.whatsappFab;
 
   return (
     <a
